@@ -1,0 +1,22 @@
+fuente,texto,n,rango,porcentaje
+oraculo,normal,630,< 3:1,16.0
+oraculo,normal,630,"3:1 a 4,5:1",10.0
+oraculo,normal,630,"4,5:1 a 7:1",22.4
+oraculo,normal,630,>= 7:1,51.6
+oraculo,grande,328,< 3:1,18.3
+oraculo,grande,328,"3:1 a 4,5:1",22.9
+oraculo,grande,328,">= 4,5:1",58.8
+yolo,normal,658,< 3:1,13.1
+yolo,normal,658,"3:1 a 4,5:1",12.2
+yolo,normal,658,"4,5:1 a 7:1",18.1
+yolo,normal,658,>= 7:1,56.7
+yolo,grande,360,< 3:1,17.8
+yolo,grande,360,"3:1 a 4,5:1",20.3
+yolo,grande,360,">= 4,5:1",61.9
+ssd,normal,771,< 3:1,11.0
+ssd,normal,771,"3:1 a 4,5:1",10.4
+ssd,normal,771,"4,5:1 a 7:1",20.5
+ssd,normal,771,>= 7:1,58.1
+ssd,grande,436,< 3:1,16.3
+ssd,grande,436,"3:1 a 4,5:1",24.1
+ssd,grande,436,">= 4,5:1",59.6

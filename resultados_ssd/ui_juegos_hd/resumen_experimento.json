@@ -1,0 +1,128 @@
+{
+  "experimento": "ssdlite_s8_ui_juegos",
+  "arquitectura": "ssdlite_s8",
+  "perfil": "ui_juegos_hd",
+  "run": "c:\\Users\\Sebastian_Garcia\\Desktop\\Tesis_Sebastian_Garcia\\runs_ssd\\ssdlite_s8_ui_juegos_ui_juegos_hd_s42",
+  "pesos_iniciales": "COCO (torchvision)",
+  "entorno": {
+    "python": "3.12.16",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "cuda": "12.8",
+    "pycocotools": "instalado",
+    "gpu": "NVIDIA GeForce RTX 3080"
+  },
+  "datos": {
+    "yaml": "C:\\Users\\Sebastian_Garcia\\Desktop\\Tesis_Sebastian_Garcia\\datasets\\game-ui\\data_local.yaml",
+    "clases": [
+      "bar",
+      "button",
+      "button prompt",
+      "control",
+      "fondo",
+      "grupo",
+      "icon",
+      "image",
+      "text"
+    ],
+    "imagenes": {
+      "test": 40,
+      "train": 258,
+      "val": 64
+    },
+    "instancias": {
+      "test": 2197,
+      "train": 8719,
+      "val": 4541
+    }
+  },
+  "hiperparametros": {
+    "epochs": 150,
+    "patience": 30,
+    "imgsz": 1024,
+    "batch": 8,
+    "optimizer": "AdamW",
+    "lr0": 0.0005,
+    "lrf": 0.01,
+    "cos_lr": true,
+    "momentum": 0.937,
+    "weight_decay": 0.0005,
+    "warmup_epochs": 3.0,
+    "warmup_momentum": 0.8,
+    "warmup_bias_lr": 0.1,
+    "box": 7.5,
+    "cls": 0.5,
+    "dfl": 1.5,
+    "dropout": 0.0,
+    "freeze": null,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.3,
+    "degrees": 0.0,
+    "shear": 0.0,
+    "perspective": 0.0,
+    "translate": 0.1,
+    "scale": 0.25,
+    "flipud": 0.0,
+    "fliplr": 0.0,
+    "mosaic": 0.0,
+    "close_mosaic": 0,
+    "mixup": 0.0,
+    "copy_paste": 0.0,
+    "amp": true,
+    "cache": false,
+    "workers": 8,
+    "device": 0,
+    "seed": 42,
+    "deterministic": true,
+    "plots": true,
+    "val": true,
+    "save_period": -1,
+    "nbs": 64,
+    "iou": 0.7,
+    "max_det": 300,
+    "val_interval": 2
+  },
+  "escalas_anclas": [
+    0.01,
+    0.0182,
+    0.033,
+    0.0599,
+    0.1087,
+    0.1975,
+    0.3586
+  ],
+  "mejor_epoca": 136,
+  "umbral_confianza": 0.23023023023023023,
+  "metricas_val": {
+    "precision": 0.3225006039140068,
+    "recall": 0.3206713971231627,
+    "mAP50": 0.2364013259631498,
+    "mAP50_95": 0.11230979538815392
+  },
+  "metricas_test": {
+    "precision": 0.2618984308610384,
+    "recall": 0.30674245232210073,
+    "mAP50": 0.21600804297967782,
+    "mAP50_95": 0.10473889134041178
+  },
+  "costo": {
+    "ms_por_captura": 42.94616333208978,
+    "MB": 9.331400871276855,
+    "parametros": 2371424
+  },
+  "yolo_mismo_codigo": {
+    "val": {
+      "precision": 0.49709977441570813,
+      "recall": 0.457116690149195,
+      "mAP50": 0.38911764864326204,
+      "mAP50_95": 0.23144175254328073
+    },
+    "test": {
+      "precision": 0.6200573258744286,
+      "recall": 0.4200162997185872,
+      "mAP50": 0.4037729661709395,
+      "mAP50_95": 0.271743472476648
+    }
+  }
+}

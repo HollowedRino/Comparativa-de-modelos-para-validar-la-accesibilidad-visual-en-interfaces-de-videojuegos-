@@ -2,12 +2,12 @@ train: ../train/images
 val: ../valid/images
 test: ../test/images
 
-nc: 8
-names: ['bar', 'button', 'button prompt', 'control', 'grupo', 'icon', 'image', 'text']
+nc: 9
+names: ['bar', 'button', 'button prompt', 'control', 'fondo', 'grupo', 'icon', 'image', 'text']
 
 roboflow:
   workspace: sebastian-gabriel-garcia-castaneda
   project: elementos-de-ui-en-videojuegos
-  version: 10
+  version: 14
   license: Private
-  url: https://app.roboflow.com/sebastian-gabriel-garcia-castaneda/elementos-de-ui-en-videojuegos/10
+  url: https://app.roboflow.com/sebastian-gabriel-garcia-castaneda/elementos-de-ui-en-videojuegos/14

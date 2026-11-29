@@ -1,0 +1,64 @@
+arch: ssdlite_s8
+data: C:\Users\Sebastian_Garcia\Desktop\Tesis_Sebastian_Garcia\datasets\game-ui\data_local.yaml
+epochs: 150
+patience: 30
+imgsz: 1024
+batch: 8
+nbs: 64
+optimizer: AdamW
+lr0: 0.0005
+lrf: 0.01
+cos_lr: true
+momentum: 0.937
+weight_decay: 0.0005
+warmup_epochs: 3.0
+warmup_momentum: 0.8
+warmup_bias_lr: 0.1
+hsv_h: 0.015
+hsv_s: 0.5
+hsv_v: 0.3
+degrees: 0.0
+translate: 0.1
+scale: 0.25
+shear: 0.0
+perspective: 0.0
+flipud: 0.0
+fliplr: 0.0
+mosaic: 0.0
+close_mosaic: 0
+mixup: 0.0
+copy_paste: 0.0
+seed: 42
+deterministic: true
+amp: true
+workers: 8
+iou: 0.7
+max_det: 300
+val_interval: 2
+device: cuda:0
+optimizer_usado: AdamW
+lr0_usado: 0.0005
+momentum_usado: 0.937
+weight_decay_usado: 0.0005
+accumulate: 8
+warmup_bias_lr_usado: 0.1
+warmup_iters: 100
+amp_usado: true
+escalas_anclas:
+- 0.01
+- 0.0182
+- 0.033
+- 0.0599
+- 0.1087
+- 0.1975
+- 0.3586
+ignorados_de_yolo:
+  box: '7.5'
+  cls: '0.5'
+  dfl: '1.5'
+  dropout: '0.0'
+  freeze: None
+  cache: 'False'
+  plots: 'True'
+  val: 'True'
+  save_period: '-1'

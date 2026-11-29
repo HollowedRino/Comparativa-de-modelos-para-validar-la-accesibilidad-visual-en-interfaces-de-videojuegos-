@@ -1,0 +1,99 @@
+{
+  "fuente": "preds_yolo_test.json",
+  "split": "test",
+  "umbral_conf": {
+    "bar": 0.26126126126126126,
+    "button": 0.26126126126126126,
+    "button prompt": 0.26126126126126126,
+    "control": 0.26126126126126126,
+    "fondo": 0.26126126126126126,
+    "grupo": 0.26126126126126126,
+    "icon": 0.26126126126126126,
+    "image": 0.26126126126126126,
+    "text": 0.26126126126126126
+  },
+  "configuracion": {
+    "REF_H": 1080,
+    "LARGE_TEXT_PX": 24,
+    "CUT_1_4_3": {
+      "normal": 4.5,
+      "grande": 3.0
+    },
+    "CUT_1_4_6": {
+      "normal": 7.0,
+      "grande": 4.5
+    },
+    "CUT_NONTEXT": 3.0,
+    "LINE_HEIGHT_MIN": 1.5,
+    "LETTER_SPACING_MIN": 0.12,
+    "WORD_SPACING_MIN": 0.16,
+    "MAX_CHARS_PER_LINE": 80,
+    "TARGET_MIN": 24,
+    "TARGET_ENH": 44,
+    "NONTEXT_PAD": 4,
+    "FONT_SIZE_FACTOR": 1.0,
+    "CAP_H": 0.72,
+    "X_H": 0.52,
+    "DESC_H": 0.21,
+    "OCR_MIN_CONF": 0.3,
+    "CONTAINER_MIN_COVER": 0.8
+  },
+  "criterios": {
+    "c1_4_3": {
+      "pasa": 9,
+      "falla": 31,
+      "NA": 0,
+      "ND": 0,
+      "capturas_con_resultado": 40,
+      "cobertura": 1.0
+    },
+    "c1_4_6": {
+      "pasa": 7,
+      "falla": 33,
+      "NA": 0,
+      "ND": 0,
+      "capturas_con_resultado": 40,
+      "cobertura": 1.0
+    },
+    "c1_4_11": {
+      "pasa": 8,
+      "falla": 29,
+      "NA": 3,
+      "ND": 0,
+      "capturas_con_resultado": 37,
+      "cobertura": 1.0
+    },
+    "c1_4_12": {
+      "pasa": 1,
+      "falla": 39,
+      "NA": 0,
+      "ND": 0,
+      "capturas_con_resultado": 40,
+      "cobertura": 1.0
+    },
+    "c1_4_8": {
+      "pasa": 15,
+      "falla": 25,
+      "NA": 0,
+      "ND": 0,
+      "capturas_con_resultado": 40,
+      "cobertura": 1.0
+    },
+    "c2_5_8": {
+      "pasa": 21,
+      "falla": 1,
+      "NA": 18,
+      "ND": 0,
+      "capturas_con_resultado": 22,
+      "cobertura": 1.0
+    },
+    "c2_5_5": {
+      "pasa": 7,
+      "falla": 15,
+      "NA": 18,
+      "ND": 0,
+      "capturas_con_resultado": 22,
+      "cobertura": 1.0
+    }
+  }
+}

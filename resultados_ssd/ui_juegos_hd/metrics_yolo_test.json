@@ -1,0 +1,41 @@
+{
+  "split": "test",
+  "per_class": [
+    {
+      "class": "bar",
+      "conf": 0.26126126126126126
+    },
+    {
+      "class": "button",
+      "conf": 0.26126126126126126
+    },
+    {
+      "class": "button prompt",
+      "conf": 0.26126126126126126
+    },
+    {
+      "class": "control",
+      "conf": 0.26126126126126126
+    },
+    {
+      "class": "fondo",
+      "conf": 0.26126126126126126
+    },
+    {
+      "class": "grupo",
+      "conf": 0.26126126126126126
+    },
+    {
+      "class": "icon",
+      "conf": 0.26126126126126126
+    },
+    {
+      "class": "image",
+      "conf": 0.26126126126126126
+    },
+    {
+      "class": "text",
+      "conf": 0.26126126126126126
+    }
+  ]
+}

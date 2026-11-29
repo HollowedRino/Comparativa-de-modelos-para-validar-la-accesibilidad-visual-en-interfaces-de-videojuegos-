@@ -1,0 +1,5 @@
+detector,criterio,fallas_oraculo,omitidas,fallas_detector,en_sobrantes,pct_omitidas,pct_sobrantes
+yolo,c1_4_3,224,59,230,59,0.263,0.257
+yolo,c1_4_11,386,194,328,133,0.503,0.405
+ssd,c1_4_3,224,90,236,92,0.402,0.39
+ssd,c1_4_11,386,259,398,267,0.671,0.671
